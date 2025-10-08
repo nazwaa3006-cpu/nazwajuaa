@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Data Diri - Nazwaa</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(to right, #f8bbd0, #b3e5fc); /* pink ke biru muda */
+            padding: 30px;
+            text-align: center;
+        }
+
+        /* Animasi teks judul bergerak */
+        .moving-text {
+            display: inline-block;
+            white-space: nowrap;
+            overflow: hidden;
+            animation: moveLeft 12s linear infinite;
+            font-size: 28px;
+            font-weight: bold;
+            color: #d81b60;
+        }
+
+        @keyframes moveLeft {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        form {
+            background-color: #e1f5fe; /* biru muda */
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: 20px auto;
+            text-align: left;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            color: #880e4f;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #f48fb1;
+            border-radius: 8px;
+        }
+
+        /* Bagian kontak */
+        .contact {
+            margin-top: 20px;
+            font-size: 16px;
+        }
+        .contact a {
+            color: #d81b60;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .contact a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Judul bergerak -->
+    <h1><span class="moving-text">Form Data Diri Nazwaa</span></h1>
+
+    <form>
+        <label>Nama:</label>
+        <input type="text" value="Nazwaa" readonly>
+
+        <label>Kelas:</label>
+        <input type="text" value="XI-7" readonly>
+
+        <label>Hobi:</label>
+        <input type="text" value="Membaca novel" readonly>
+
+        <label>Detail Hobi:</label>
+        <textarea readonly>Saya sangat suka membaca novel karena bisa membawa saya ke dunia imajinasi dan memperluas wawasan.</textarea>
+
+        <label>Cita-cita:</label>
+        <input type="text" value="Akpol" readonly>
+
+        <label>Alasan Cita-cita:</label>
+        <textarea readonly>Saya ingin masuk Akpol karena ingin menjadi polisi yang disiplin dan membela keadilan.</textarea>
+
+        <label>Alamat:</label>
+        <input type="text" placeholder="Isi alamat di sini...">
+
+        <label>Tanggal Lahir:</label>
+        <input type="text" value="30 Juni 2009" readonly>
+
+        <label>Anak ke:</label>
+        <input type="number" value="2" readonly>
+    </form>
+
+    <!-- Bagian kontak -->
+    <div class="contact">
+        <p>📸 Instagram: <a href="https://www.instagram.com/nnazwajua?igsh=MWo0dmdrOGpocmZ4bg==" target="_blank">@nnazwajua</a></p>
+        <p>📧 Gmail: <a href="mailto:nazwaa.naurah3006@gmail.com">nazwaa.naurah3006@gmail.com</a></p>
+    </div>
+</body>
+</html>
